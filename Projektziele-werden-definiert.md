@@ -3,3 +3,9 @@
 
 Leistungsziele:
 ![](https://raw.githubusercontent.com/NoelV/Andis-ticketing/development/Leistungsziele.png)
+
+
+Vorgehensziele:
+
+Wir planen unser vorgehen in einem mehrstufigen Scrum ähnlichen dynamischen Projektaufbau. Wir gedenken drei releases.
+ 
