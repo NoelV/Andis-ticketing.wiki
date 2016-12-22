@@ -7,5 +7,5 @@ Leistungsziele:
 
 Vorgehensziele:
 
-Wir planen unser vorgehen in einem mehrstufigen Scrum ähnlichen dynamischen Projektaufbau. Wir gedenken drei releases.
+Wir planen unser vorgehen in einem mehrstufigen Scrum ähnlichen dynamischen Projektaufbau. Wir gedenken drei releases durchzuführen in denen die jeweiligen tasks unterteilt sind. Im mittleren, zweiten release 
  
