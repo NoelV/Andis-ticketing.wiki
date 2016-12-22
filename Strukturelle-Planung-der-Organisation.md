@@ -4,8 +4,7 @@
 ## Struktur nach Funktion:
 
 Das folgende Organigramm zeigt ein Beispiel einer Funktion orientierten Unternehmens Struktur 
-<Not uploaded yet>
-
+![](https://github.com/NoelV/Andis-ticketing/blob/development/Screen%20Shot%202016-12-21%20at%2015.19.41.png?raw=true)
 
 **Vorteile:**
 Durch das zentralisieren der Arbeitskräfte erhält man eine kosten effizientere Organisation ausgründe von höherer Auslastung. Zusätzlich hat die Einkaufs Abteilung einen besseren überblick über die anstehenden kosten.
