@@ -2,4 +2,4 @@
 
 
 Leistungsziele:
-![](https://raw.githubusercontent.com/NoelV/Andis-ticketing/development/LZ.png)
+![](https://raw.githubusercontent.com/NoelV/Andis-ticketing/development/Leistungsziele.png)
