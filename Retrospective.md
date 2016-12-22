@@ -7,12 +7,14 @@
 **Place:** TBZ - Teamsitzungsraum  
 
 ### Positive
-* ...
-* ...
+* Gute planung
+* Ana weiss was eine Retrospective ist.
+* Liegen zeitmässig gut in der zeit. Zeit
+* Öbis nützlichs isch ammel praktisch.
 
 ### Negative
-* ...
-* ...
+* Tasks wurden nicht vollständig abgearbeitet.
+* Chrigiszewski ist nicht anwesend.
 
 ## Retrospective Release 2
 
