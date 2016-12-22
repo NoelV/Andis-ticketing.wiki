@@ -18,7 +18,7 @@ Das abkapseln der Abteilungenbenötigt einen wesentlich höheren verwaltungsaufw
 ## Struktur nach Objekten
 
 Die folgende Grafik zeigt eine Unternehmens Struktur nach Objekten aufgeteilt. 
-<Not uploaded yet>
+![](https://raw.githubusercontent.com/NoelV/Andis-ticketing/development/Screen%20Shot%202016-12-21%20at%2015.29.48.png)
 
 **Vorteile:**
 Vorteil der Aufteilung nach Produktgruppen (Objekten) bringt der Abteilungen grosse Selbständigkeit und erhöht ihre Flexibilität in Bezug auf die weiter Entwicklung und die Möglichkeit besser auf den markt einzugehen. 
@@ -31,7 +31,7 @@ Mei schlechter Organisation besteht die mögliche wirtschaftlichen Doppelspurigk
 ## Struktur nach Aufgaben:
 
 Die folgende struktur zeigt eine Organisation nach aufgaben. Dies ist auch die meist verwändete form der organisation in Dynamisch organisierten firmen.
-<Not uploaded yet>
+![](https://raw.githubusercontent.com/NoelV/Andis-ticketing/development/Screen%20Shot%202016-12-21%20at%2015.40.23.png)
  
 
 **Vorteil:**
