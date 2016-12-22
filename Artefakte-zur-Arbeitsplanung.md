@@ -6,3 +6,4 @@ Der vergleich zu der agilen Team-Planung werden hier die Arbeiten nicht kontinui
 Im Gegensatz zu Scrum bei denen Arbeiten aufgeteilt werden können ist dies bei einem WBS nicht möglich, da sich die Aufgaben nicht ähneln, sondern sich komplett voneinander unterscheiden, müssen. Die einzelnen Arbeitspakete werden danach ohne Teambesprechung vom Projektmanagement an die einzelnen Mitarbeiter ausgeteilt.
 # Umsetzung mit CPM (Critical Path Method)
 Bei CPM handelt es sich um eine Vorgangsübersicht mithilfe eines Netzplanes. Diese wird Pfeilen sowie Strichen dargestellt. Damit werden alle Vorgänge eines Projektes mit der jeweiligen Dauer richtig zueinander in Beziehung gesetzt -> siehe Beispiel:
+![Netzplan](https://upload.wikimedia.org/wikipedia/de/0/03/Methode_des_kritischen_Fadens.jpg)
