@@ -1,2 +1,1 @@
-© All rights reserved.
-asdfasdf
+© All rights reserved - Noël Voèlin, Noah Lichtenecker, Christoph Libiszewski, Daniel Keller, Anastasia Cora
