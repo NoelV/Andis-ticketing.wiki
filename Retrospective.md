@@ -8,13 +8,11 @@
 
 ### Positive
 * Gute planung
-* Ana weiss was eine Retrospective ist.
-* Liegen zeitmässig gut in der zeit. Zeit
-* Öbis nützlichs isch ammel praktisch.
+* Liegen zeitmässig gut in der zeit.
 
 ### Negative
-* Tasks wurden nicht vollständig abgearbeitet.
-* Chrigiszewski ist nicht anwesend.
+* Tasks wurden nicht vollständig abgearbeitet. (Werden aber nachgearbeitet am kommenden Wochenende)
+* Christoph ist nicht anwesend.
 
 ## Retrospective Release 2
 
