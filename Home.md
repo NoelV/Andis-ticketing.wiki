@@ -6,5 +6,3 @@ The main goal is to create a prototype software and to learn how to build a proj
 Disclaimer: We are not professionals.
 
 Thanks and Enjoy.
-
-All rights reserved.
