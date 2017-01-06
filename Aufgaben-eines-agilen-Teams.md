@@ -22,12 +22,12 @@ Bevor ein Release-Prozess anfängt wird immer zuerst geplannt. Dazu wird ein Pla
 Später wird der Sprint gestartet und jeden nimmt sich einen Task und weist ihm sich selber zu. Dannach wird er abgearbeitet und dann wird im Trello dokumentiert ob die Schätzung richtig geschätzt wurde oder nicht. Und wie viel Fibonacci Punkte man dann schlussendlich gebraucht hatte.
 
 ### Review bzw. DOD (Definition of Done)
-Sobald ein Task fetig gestellt wurde. Übernimmt eine andere Person diesen Task. Seine/Ihre Aufgaben sind:
-- Applikation: 
+Sobald ein Task fetig gestellt wurde, wird ein Review , des Typs "Inspektion" durchgeführt. Eine andere Person übernimmt diesen Task, dabei sind seine/ihre Aufgaben:
+- bei einer Applikation: 
     - Funktionale Testen
     - vorhandene Unit Tests durchzuführen
     - Clean Code und Guidelines sicherzustellen
-- Texte / Dokumentation: 
+- bei Texten oder Dokumentation: 
     - Verständlichkeit prüfen
     - Roter Faden analysieren
     - Lesbarkeit von Bildern und Diagramme prüfen
@@ -39,7 +39,7 @@ Schlägt einer dieser Punkte fehl, wird der Task wieder aufgemacht und die vorhe
 ### Retro
 Nach jedem Release wird eine Retrospektive gemacht. Dabei schreiben alle Mitglieder des Teams positive und negative Punkte auf. Dabei geht es nciht um funktionale oder programmpfezifische Dinge, sondern um zum Beispiel die Team-Atmosphäre. Dies hilft allen Mitglieder, beim nächsten Release, die negativen Punkte zu vermeiden oder zu verbessern und die positiven Punkte beizuhalten. So wird auchjedem klar, wie die anderen Personen denken, dies hilft auch die Teammitglieder zu motivieren. 
 
-Wä^hrend und nach jedem Retro Meeting wird ein kleines [Protokoll](https://github.com/NoelV/Andis-ticketing/wiki/Retrospective-Protokoll) erstellt.
+Während und nach jedem Retro Meeting wird ein kleines [Protokoll](https://github.com/NoelV/Andis-ticketing/wiki/Retrospective-Protokoll) erstellt.
 
 ##Umgang mit Lösungsansatz
 Sobald eine Personen eine Task bekommt. Muss er sich eine Lösung überlegen, wie dies zu lösen sein könnte. 
