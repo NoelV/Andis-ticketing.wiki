@@ -28,18 +28,20 @@ Sobald ein Task fetig gestellt wurde. Übernimmt eine andere Person diesen Task.
     - vorhandene Unit Tests durchzuführen
     - Clean Code und Guidelines sicherzustellen
 - Texte / Dokumentation: 
-    - Verstädnlichkeit prüfen
+    - Verständlichkeit prüfen
     - Roter Faden analysieren
     - Lesbarkeit von Bildern und Diagramme prüfen
     - Vollständigkeit prüfen
     - Grammatik prüfen
 
-Schlägt einer dieser Punkte fehl, wird der Task wieder aufgemacht und die vorherige Person muss die Probleme lösen. Die Review-Person muss nach jedem Review in der Story (Trello) dokumentieren, ob der Task in Ordnung ist oder noch Bearbeitungen braucht (diese müssen beschrieben werden).
+Schlägt einer dieser Punkte fehl, wird der Task wieder aufgemacht und die vorherige Person muss die Probleme lösen. Die Review-Person muss nach jedem Review in der Story (Trello) dokumentieren, ob der Task in Ordnung ist oder noch Bearbeitungen braucht (diese müssen beschrieben werden). Sobald der Task reviewed wurde, kann der für diesen Task erstellter Branch in der master gemerged werden.
 
 ### Retro
 Nach jedem Release wird eine Retrospektive gemacht. Dabei schreiben alle Mitglieder des Teams positive und negative Punkte auf. Dabei geht es nciht um funktionale oder programmpfezifische Dinge, sondern um zum Beispiel die Team-Atmosphäre. Dies hilft allen Mitglieder, beim nächsten Release, die negativen Punkte zu vermeiden oder zu verbessern und die positiven Punkte beizuhalten. So wird auchjedem klar, wie die anderen Personen denken, dies hilft auch die Teammitglieder zu motivieren. 
 
+Wä^hrend und nach jedem Retro Meeting wird ein kleines [Protokoll](https://github.com/NoelV/Andis-ticketing/wiki/Retrospective-Protokoll) erstellt.
+
 ##Umgang mit Lösungsansatz
-text
+Sobald eine Personen eine Task bekommt. Muss er sich eine Lösung überlegen, wie dies zu lösen sein könnte. 
 
 ##Wie erreicht das Team eine kontinuierliche Produktverbesserung?
