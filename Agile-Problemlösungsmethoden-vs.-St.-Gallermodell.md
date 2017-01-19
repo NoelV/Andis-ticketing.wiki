@@ -9,7 +9,7 @@ Dies ist die Mittlere ebene, hier werden Konzepte entwickelt mit denen die Ziele
 3. Operatives Management
 Dies ist die unterste Ebene und beschäftigt sich mit den Finanzen und der Qualitätssicherung
 
-Bild ------------------------------
+![](https://github.com/NoelV/Andis-ticketing/blob/development/stgallerdiagramm.jpg?raw=true)
 
 Agiles Problemlösungsmethoden
 Dies ist eine Andere Art Projekte zu Planen und Durchzuführen. Hier wird mit verschiedenen 	Tasks und mit Releasedaten gearbeitet die in speziellen Zyklen abgearbeitet werden.
