@@ -14,7 +14,7 @@ Dies ist die unterste Ebene und beschäftigt sich mit den Finanzen und der Quali
 Agiles Problemlösungsmethoden
 Dies ist eine Andere Art Projekte zu Planen und Durchzuführen. Hier wird mit verschiedenen 	Tasks und mit Releasedaten gearbeitet die in speziellen Zyklen abgearbeitet werden.
 
-Bild ------------------------
+![](https://github.com/NoelV/Andis-ticketing/blob/development/scrumdiagram.png?raw=true)
 
 Nun möchte ich die Unterschiede zwischen den beiden Modellen aufzeigen.
 -In der Umwelt der Unternehmung
