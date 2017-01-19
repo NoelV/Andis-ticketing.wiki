@@ -6,7 +6,7 @@ Vor-/Nachteile zur Linienorganisation**
   -schwierigkeit bei Kompetenz zuweisungen
   -schwierigkeiten bei Fehlerzuweisung
 
-Bild -------------------------------
+![](https://github.com/NoelV/Andis-ticketing/blob/development/linienorganisation.gif?raw=true)
 
 **Vor-/Nachteile zur Stab-/Linienorganisation**
   +jeder Arbeiter hat nur einen Vorgesetzten
@@ -16,7 +16,7 @@ Bild -------------------------------
   -autoritäres Führungsverhalten wird verstärkt
   -höhere Kosten
 
-Bild-----------------------------
+![](https://github.com/NoelV/Andis-ticketing/blob/development/stablinie.jpg?raw=true)
 
 Vor-/Nachteile zur Funktionalen Organisation
   +Spezialisierung
@@ -28,7 +28,7 @@ Vor-/Nachteile zur Funktionalen Organisation
   -Fehlendes Verständnis für andere Bereiche
   -Wenig Innovationspotential
 
-Bild --------------------------------------------
+![](https://github.com/NoelV/Andis-ticketing/blob/development/funktional.jpg?raw=true)
 
 Vor-/Nachteile zur Matrix Organisation
   +kurze Kommunikationswege
@@ -38,4 +38,4 @@ Vor-/Nachteile zur Matrix Organisation
   -Auslastung ist nur schwer abschätzbar
   -langandauernde Entscheidungsfindung
 
-Bild ------------------------
+![](https://github.com/NoelV/Andis-ticketing/blob/development/matrix%20echt.jpg?raw=true)
