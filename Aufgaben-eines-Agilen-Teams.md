@@ -1,3 +1,5 @@
+#Aufgaben eines Agilen Teams
+
 ## Welche Rollen gehören nun alle in ein agiles Team?
 
 Idealerweise befinden sich in einem Team alle Rollen, welche benötigt werden, um das zu entwickelnde Produkt an die Anwender ausliefern zu können. Wenn wir eine Wertstromanalyse für eine Produktentwicklung durchführen, dann würden wir also aus jedem der dort identifizierten Bereiche mindestens eine Person in ein agiles Team stecken, damit diese dort gemeinsam dafür sorgen können, dass das richtige Produkt in der richtigen Qualität gebaut und geliefert wird.
